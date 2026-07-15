@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- Intellyra mark — the constellation Lyra. Vega is the amber star. -->
+  <rect width="512" height="512" fill="#16283d"/>
+
+  <!-- faint blueprint grid -->
+  <g stroke="#22374f" stroke-width="1">
+    <path d="M0 128 H512 M0 256 H512 M0 384 H512 M128 0 V512 M256 0 V512 M384 0 V512"/>
+  </g>
+
+  <g transform="translate(256,262) scale(17.5) translate(-12.5,-11.75)">
+    <!-- constellation lines -->
+    <g stroke="#a8cdf0" stroke-width="0.55" fill="none" stroke-linecap="round">
+      <path d="M7.5 5 L13 4 M7.5 5 L9.5 10.5 M9.5 10.5 L16 9.5 M16 9.5 L17.5 18.5 M17.5 18.5 L11 19.5 M11 19.5 L9.5 10.5"/>
+    </g>
+    <!-- Vega -->
+    <circle cx="7.5" cy="5" r="1.7" fill="#e09e33"/>
+    <circle cx="7.5" cy="5" r="2.6" fill="none" stroke="#e09e33" stroke-width="0.28" opacity="0.55"/>
+    <!-- the parallelogram stars -->
+    <circle cx="13" cy="4" r="0.85" fill="#f2f6fa"/>
+    <circle cx="9.5" cy="10.5" r="0.85" fill="#f2f6fa"/>
+    <circle cx="16" cy="9.5" r="0.85" fill="#f2f6fa"/>
+    <circle cx="17.5" cy="18.5" r="0.85" fill="#f2f6fa"/>
+    <circle cx="11" cy="19.5" r="0.85" fill="#f2f6fa"/>
+  </g>
+</svg>
