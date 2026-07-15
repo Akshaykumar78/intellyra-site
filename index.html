@@ -39,109 +39,128 @@
 <main>
 
   <!-- ================= Hero ================= -->
-  <section class="hero">
+  <section class="hero hero-center">
     <div class="wrap">
       <p class="eyebrow">Study copilot for serious aspirants</p>
       <h1>Ask your books, not the internet.</h1>
       <p class="hero-sub">
-        Upload the books and notes you already trust. Intellyra answers your questions
-        from them — cited down to the page, shaped for the exam hall. No internet
-        guesswork, no "sounds right" answers you can't verify.
+        Upload the books and notes you already trust. Get answers cited down to the
+        page — from your library only, shaped for the exam hall.
       </p>
       <div class="hero-actions">
         <a class="btn btn-solid" href="#early-access">Get early access</a>
-        <a class="btn btn-ghost" href="#how">See how it works</a>
+        <a class="btn btn-ghost" href="#pricing">See pricing</a>
       </div>
+      <p class="trust-line">
+        <span>Free plan</span><span>No card needed</span><span>Your books stay private</span>
+      </p>
 
-      <div class="chat-frame" role="img" aria-label="Example chat: a question about Money Bills answered with citations to specific pages of the user's own books.">
-        <div class="chat-head">Intellyra — My Library · 7 books indexed</div>
-        <div class="chat-body">
-          <div class="msg user">What's the difference between a Money Bill and a Financial Bill? Answer from my books.</div>
-          <div class="msg bot">
-            <p>A <strong>Money Bill</strong> contains <em>only</em> matters listed in Article 110(1)
-            — taxation, government borrowing, and the Consolidated Fund. A
-            <strong>Financial Bill</strong> touches those matters <em>plus</em> other provisions,
-            so unlike a Money Bill it needs passage in both Houses, and the Rajya Sabha
-            can amend it.</p>
-            <div class="cites">
-              <span class="cite-chip">Indian Polity · Laxmikanth · p. 214</span>
-              <span class="cite-chip">Intro to the Constitution · Basu · p. 189</span>
-            </div>
+      <!-- App mockup: citation chip ↔ highlighted source, the core loop -->
+      <div class="app-stage">
+        <div class="browser-frame" role="img"
+             aria-label="The Intellyra app: a library sidebar, an open book page with a highlighted passage, and a chat whose answer cites that exact passage.">
+          <div class="browser-bar">
+            <span class="b-dot amber"></span><span class="b-dot"></span><span class="b-dot"></span>
+            <span class="b-url">app.intellyra.tech / my-library</span>
           </div>
-          <div class="msg user">Now a 50-word version I can write in Mains.</div>
-          <div class="msg bot"><span class="typing-dots" aria-label="Intellyra is typing"><span></span><span></span><span></span></span></div>
+          <div class="app-ui">
+            <aside class="app-side">
+              <span class="side-title">MY LIBRARY</span>
+              <span class="side-item active">Indian Polity — Laxmikanth</span>
+              <span class="side-item">Spectrum — Modern India</span>
+              <span class="side-item">GC Leong — Geography</span>
+              <span class="side-item">My Notes — Ethics</span>
+              <span class="side-item">PYQs 2013–2025</span>
+              <span class="side-add">+ Add books</span>
+            </aside>
+            <section class="app-doc">
+              <div class="doc-page">
+                <span class="doc-head">Indian Polity · Laxmikanth · p. 214</span>
+                <div class="doc-line w95"></div>
+                <div class="doc-line w90"></div>
+                <div class="doc-line w80"></div>
+                <div class="doc-highlight">
+                  "A Money Bill shall contain <em>only</em> provisions dealing with the matters
+                  enumerated in Article 110(1) — taxation, borrowing, and the Consolidated
+                  Fund of India…"
+                </div>
+                <div class="doc-line w95"></div>
+                <div class="doc-line w90"></div>
+                <div class="doc-line w60"></div>
+              </div>
+            </section>
+            <section class="app-chat">
+              <div class="msg user">Money Bill vs Financial Bill — the difference?</div>
+              <div class="msg bot">
+                <p>A <strong>Money Bill</strong> contains only Article 110(1) matters. A
+                <strong>Financial Bill</strong> also covers other provisions — so it needs
+                both Houses, and the Rajya Sabha can amend it.</p>
+                <div class="cites">
+                  <span class="cite-chip active">Laxmikanth · p. 214</span>
+                  <span class="cite-chip">Basu · p. 189</span>
+                </div>
+              </div>
+              <div class="chat-input">Ask your library…</div>
+            </section>
+          </div>
         </div>
+        <p class="mockup-caption"><span class="cap-dot"></span>tap a citation — the exact passage lights up in your book</p>
+      </div>
+
+      <div class="exam-row" aria-label="Exams Intellyra is built for">
+        <span class="exam-chip">UPSC CSE</span>
+        <span class="exam-chip">State PCS</span>
+        <span class="exam-chip">UGC NET</span>
+        <span class="exam-chip">Judiciary</span>
+        <span class="exam-chip">CA / CS</span>
+        <span class="exam-chip">Medical theory</span>
+        <span class="exam-chip">Any exam that lives in books</span>
       </div>
     </div>
   </section>
 
-  <!-- ================= Features ================= -->
-  <section class="section" id="features">
-    <div class="wrap">
-      <div class="section-head">
-        <h2>Answers you can trace, not just trust</h2>
-        <p>Generic AI chat gives you confident answers from nowhere. Intellyra gives you answers from the exact shelf you'd revise from — and shows its work.</p>
-      </div>
-      <div class="module-grid">
-        <div class="module">
-          <span class="module-id">mod-01</span>
-          <h3>Cited to the page</h3>
-          <p>Every claim carries the book and page it came from. Tap a citation to read the original passage before you rely on it.</p>
-        </div>
-        <div class="module">
-          <span class="module-id">mod-02</span>
-          <h3>Your library only</h3>
-          <p>Answers come exclusively from the books and notes you upload — never from internet guesswork that sounds right until the examiner reads it.</p>
-        </div>
-        <div class="module">
-          <span class="module-id">mod-03</span>
-          <h3>PYQ-aware</h3>
-          <p>Upload past papers and answers flag where the exam has already touched a topic — so you study what actually gets asked.</p>
-        </div>
-        <div class="module">
-          <span class="module-id">mod-04</span>
-          <h3>Exam-shaped answers</h3>
-          <p>Definitions, thinkers, applied examples, the 50-word version — synthesis you can reproduce under time pressure, not essays of fluff.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= How it works ================= -->
+  <!-- ================= How it works (3 steps) ================= -->
   <section class="section" id="how">
     <div class="wrap">
       <div class="section-head">
-        <h2>How it works</h2>
-        <p>Your library becomes a system you can question. Nothing leaves it; everything cites back into it.</p>
+        <h2>From bookshelf to answers in three steps</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="step-num">01</span>
+          <h3>Upload your shelf</h3>
+          <p>PDFs, notes, coaching material, past papers — messy is fine. Your library, exactly as you revise from it.</p>
+        </div>
+        <div class="step">
+          <span class="step-num">02</span>
+          <h3>We map every page</h3>
+          <p>Each book is indexed page by page, so every future answer can point back to the exact place it came from.</p>
+        </div>
+        <div class="step">
+          <span class="step-num">03</span>
+          <h3>Ask, verify, revise</h3>
+          <p>Ask anything. Read the answer, tap the citation, check the source — then put it in your notes with confidence.</p>
+        </div>
       </div>
 
       <figure class="schematic-frame">
         <svg class="schematic-svg" viewBox="0 0 900 250" role="img"
              aria-label="System diagram: your books are page-indexed, retrieved from, and answered over, producing cited answers — with your follow-up questions improving retrieval.">
-
-          <!-- flow lines -->
           <line class="flow draw" x1="170" y1="120" x2="242" y2="120"/>
           <polygon class="arrowhead fade-in d1" points="242,115 252,120 242,125"/>
-
           <line class="flow draw d2" x1="400" y1="120" x2="472" y2="120"/>
           <polygon class="arrowhead fade-in d2" points="472,115 482,120 472,125"/>
-
           <line class="flow draw d3" x1="630" y1="120" x2="702" y2="120"/>
           <polygon class="arrowhead fade-in d3" points="702,115 712,120 702,125"/>
-
-          <!-- feedback loop -->
           <path class="flow flow-dash draw d3" d="M 795 150 L 795 210 L 325 210 L 325 154"/>
           <polygon class="arrowhead fade-in d4" points="320,154 325,144 330,154"/>
           <text class="anno fade-in d4" x="470" y="202">your follow-ups sharpen what gets retrieved next</text>
-
-          <!-- boxes -->
           <g class="fade-in">
             <rect class="box" x="20" y="90" width="150" height="60" rx="5"/>
             <text class="box-label" x="95" y="126" text-anchor="middle">YOUR BOOKS</text>
             <circle class="port" cx="170" cy="120" r="4"/>
             <text class="anno" x="26" y="76">PDFs · notes · past papers</text>
           </g>
-
           <g class="fade-in d1">
             <rect class="box" x="252" y="90" width="148" height="60" rx="5"/>
             <text class="box-label" x="326" y="126" text-anchor="middle">PAGE INDEX</text>
@@ -149,7 +168,6 @@
             <circle class="port" cx="400" cy="120" r="4"/>
             <text class="anno" x="258" y="76">every page mapped</text>
           </g>
-
           <g class="fade-in d2">
             <rect class="box" x="482" y="90" width="148" height="60" rx="5"/>
             <text class="box-label" x="556" y="126" text-anchor="middle">MODEL</text>
@@ -157,7 +175,6 @@
             <circle class="port" cx="630" cy="120" r="4"/>
             <text class="anno" x="488" y="76">reads only your library</text>
           </g>
-
           <g class="fade-in d3">
             <rect class="box" x="712" y="90" width="168" height="60" rx="5"/>
             <text class="box-label" x="796" y="126" text-anchor="middle">CITED ANSWER</text>
@@ -165,8 +182,145 @@
             <text class="anno" x="718" y="76">page-cited · exam-shaped</text>
           </g>
         </svg>
-        <figcaption>fig. 01 — how Intellyra answers: retrieval over your page-indexed library, so every answer can point back to its source.</figcaption>
+        <figcaption>fig. 01 — under the hood: retrieval over your page-indexed library, so every answer can point back to its source.</figcaption>
       </figure>
+    </div>
+  </section>
+
+  <!-- ================= Features (alternating rows) ================= -->
+  <section class="section" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Answers you can trace, not just trust</h2>
+        <p>Generic AI chat gives you confident answers from nowhere. Intellyra gives you answers from the exact shelf you'd revise from — and shows its work.</p>
+      </div>
+
+      <div class="feature-row">
+        <div class="feature-copy">
+          <span class="module-id">mod-01 · citations</span>
+          <h3>Cited to the page</h3>
+          <p>Every claim carries the book and page it came from. Tap a citation and the
+          original passage opens beside the answer — verification takes one tap, not a
+          search through 600 pages.</p>
+        </div>
+        <div class="feature-visual">
+          <span class="mini-label">Answer cites →</span>
+          <div class="pill-row">
+            <span class="cite-chip active">Laxmikanth · p. 214</span>
+          </div>
+          <div class="mini-passage">
+            "A Money Bill shall contain <em>only</em> provisions dealing with the matters
+            enumerated in Article 110(1)…"
+          </div>
+        </div>
+      </div>
+
+      <div class="feature-row flip">
+        <div class="feature-copy">
+          <span class="module-id">mod-02 · grounding</span>
+          <h3>Your library only</h3>
+          <p>Answers come exclusively from what you upload — never from internet
+          guesswork that sounds right until the examiner reads it. If your books don't
+          cover something, Intellyra says so instead of inventing an answer.</p>
+        </div>
+        <div class="feature-visual">
+          <span class="mini-label">Answer sources</span>
+          <div class="pill-row">
+            <span class="pill on">My library — ON</span>
+            <span class="pill">Open internet — OFF</span>
+          </div>
+          <div class="mini-passage" style="background: var(--paper); border-left-color: var(--blue);">
+            "Your books don't cover the 106th Amendment. Want me to flag this as a gap
+            in your notes?"
+          </div>
+        </div>
+      </div>
+
+      <div class="feature-row">
+        <div class="feature-copy">
+          <span class="module-id">mod-03 · pyq-aware</span>
+          <h3>Knows what the exam asks</h3>
+          <p>Upload past papers and every answer flags where the exam has already
+          touched the topic — which year, which paper, how it was framed. Study what
+          actually gets asked, not what's merely interesting.</p>
+        </div>
+        <div class="feature-visual">
+          <span class="mini-label">This topic in past papers</span>
+          <div class="pill-row">
+            <span class="pill amber">Prelims 2018 · Q42</span>
+            <span class="pill amber">Mains GS-2 2022</span>
+            <span class="pill amber">Mains GS-2 2015</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="feature-row flip">
+        <div class="feature-copy">
+          <span class="module-id">mod-04 · exam-shaped</span>
+          <h3>Answers shaped for marks</h3>
+          <p>Definitions, thinkers, applied examples — and the same answer re-cut to the
+          length you'll actually write. Synthesis you can reproduce under time pressure,
+          not essays of fluff.</p>
+        </div>
+        <div class="feature-visual">
+          <span class="mini-label">Re-cut this answer as</span>
+          <div class="pill-row">
+            <span class="pill on">50 words</span>
+            <span class="pill">150 words</span>
+            <span class="pill">250 words</span>
+            <span class="pill">One-page note</span>
+            <span class="pill">Flashcard</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Comparison ================= -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Why not just use a generic AI chat?</h2>
+        <p>Because "sounds right" and "is in your book" are different things — and only one of them earns marks.</p>
+      </div>
+      <div class="compare-wrap">
+        <table class="compare">
+          <thead>
+            <tr>
+              <th></th>
+              <th>Generic AI chat</th>
+              <th class="us">Intellyra</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="row-label">Source of answers</td>
+              <td class="dim">The whole internet, unverifiable</td>
+              <td class="us">Only the books you upload</td>
+            </tr>
+            <tr>
+              <td class="row-label">Citations</td>
+              <td class="dim">Rare — sometimes invented</td>
+              <td class="us">Every claim, down to the page</td>
+            </tr>
+            <tr>
+              <td class="row-label">When it doesn't know</td>
+              <td class="dim">Answers anyway, confidently</td>
+              <td class="us">Tells you it's not in your library</td>
+            </tr>
+            <tr>
+              <td class="row-label">Answer format</td>
+              <td class="dim">Conversation-shaped</td>
+              <td class="us">Exam-shaped — 50/150/250 words</td>
+            </tr>
+            <tr>
+              <td class="row-label">Your syllabus</td>
+              <td class="dim">Doesn't know it exists</td>
+              <td class="us">PYQ-aware from your past papers</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </div>
   </section>
 
@@ -220,8 +374,60 @@
       <p class="pricing-fineprint">
         Launch pricing for the first cohort — it stays yours for as long as you subscribe.
         Prices include GST. Cancel anytime; access runs to the end of the billing period.
-        Unlimited is subject to fair use.
+        Unlimited is subject to fair use. Full refund within 7 days of your first payment.
       </p>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Questions aspirants ask us</h2>
+        <p>The full list lives in <a href="help.html">Help &amp; FAQ</a>.</p>
+      </div>
+      <article class="faq">
+        <details>
+          <summary>Which exams does it work for?</summary>
+          <div class="faq-body">
+            <p>Built first for UPSC CSE — GS and optionals — and it fits any exam whose
+            preparation lives in books and PDFs: state PCS, NET, judiciary, CA, medical
+            theory. If you revise from a shelf, it works.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Can the answers be wrong?</summary>
+          <div class="faq-body">
+            <p>Yes — every AI can be wrong, and anyone who says otherwise is selling
+            something. That's why every answer is cited: checking the page takes one
+            tap, and nothing should go into your answer copy unverified.</p>
+          </div>
+        </details>
+        <details>
+          <summary>What happens to the books I upload?</summary>
+          <div class="faq-body">
+            <p>They stay private to your account — never shared, never sold, never used
+            to train models. Delete them and they're gone. Full commitment in the
+            <a href="privacy.html">privacy policy</a>.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Am I allowed to upload my books?</summary>
+          <div class="faq-body">
+            <p>Books you've bought, materials from courses you're enrolled in, and your
+            own notes — for your own study — are exactly what Intellyra is for. Don't
+            upload pirated material; details in the <a href="terms.html">terms</a>.</p>
+          </div>
+        </details>
+        <details>
+          <summary>When do I get access?</summary>
+          <div class="faq-body">
+            <p>We're onboarding in small batches so every aspirant gets real support.
+            Request early access below and we'll email you your slot — first come,
+            first served.</p>
+          </div>
+        </details>
+      </article>
     </div>
   </section>
 
@@ -230,7 +436,7 @@
     <div class="wrap">
       <div class="section-head">
         <h2>Get early access</h2>
-        <p>We're onboarding the first cohort in small batches so every aspirant gets real support. Tell us about your exam and we'll reserve your spot.</p>
+        <p>Small batches, real support, launch pricing locked for life. Tell us about your exam and we'll reserve your spot.</p>
       </div>
 
       <div class="contact-grid">
