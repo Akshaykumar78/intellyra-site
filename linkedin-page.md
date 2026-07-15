@@ -26,7 +26,7 @@ LinkedIn account (LinkedIn requires a personal profile as the page admin).
 
 **Website:** https://intellyra.tech
 
-**Industry:** Software Development *(alternative: IT Services and IT Consulting)*
+**Industry:** E-Learning Providers *(alternative: Software Development)*
 
 **Company size:** 2–10 employees
 
@@ -36,32 +36,34 @@ LinkedIn account (LinkedIn requires a personal profile as the page admin).
 
 **Founded:** 2026
 
-**Tagline** (120-char limit — this one is 96):
+**Tagline** (120-char limit — this one is 88):
 
-> AI software studio. We design, build, and run production AI systems that work with your data.
+> Study copilot for serious aspirants — answers from your own books, cited to the page.
 
 **About** (paste into the description field):
 
-> Intellyra is an AI software studio. We design, build, and operate AI systems that
-> make it to production — not just to the demo.
+> Intellyra is a study copilot for serious exam preparation.
 >
-> What we build:
-> • Custom AI products — from first prototype to the version your customers rely on
-> • LLM integrations — copilots and smart features inside the software your team already uses
-> • Retrieval & knowledge systems — RAG pipelines that answer from your documents, with citations
-> • Automation & agents — real workflows handled end-to-end, with humans in control
+> Upload the books, notes, and past papers you already trust. Ask questions. Get
+> answers drawn only from that library — every claim cited down to the book and page,
+> so you can verify before it goes into your answer copy.
 >
-> How we're different: every release passes an evaluation suite built on your data and
-> your definition of correct. Your data is used only to deliver your system — never to
-> train models for anyone else. That's in our contracts, not just our marketing.
+> Why aspirants use it:
+> • Cited to the page — tap any citation and read the original passage
+> • Your library only — no internet guesswork that sounds right until the examiner reads it
+> • PYQ-aware — see where the exam has already touched a topic
+> • Exam-shaped answers — definitions, thinkers, examples, the 50-word version
 >
-> Have a workflow AI should be doing? → hello@intellyra.tech
+> Your books and chats stay private: never shared, never used to train models. Built
+> first for UPSC CSE, works for any exam that lives in books and PDFs.
+>
+> Early access is open → https://intellyra.tech
 
 **Specialties** (comma-separated field):
 
-> Artificial Intelligence, LLM Integration, Retrieval-Augmented Generation, AI Agents,
-> Machine Learning, Custom Software Development, AI Consulting, MLOps, AI Product
-> Development, Workflow Automation
+> EdTech, Exam Preparation, UPSC, AI Study Tools, Retrieval-Augmented Generation,
+> Artificial Intelligence, E-Learning, Spaced Learning, Education Technology,
+> Study Copilot
 
 ---
 
@@ -69,14 +71,14 @@ LinkedIn account (LinkedIn requires a personal profile as the page admin).
 
 > Intellyra is live. 🌟
 >
-> We're an AI software studio with one standard: the system has to hold up in front of
-> real users, on real data, at real volume. LLM integrations, retrieval systems, custom
-> AI products — designed, built, and operated.
+> Generic AI chat gives you confident answers from nowhere. That's useless when your
+> marks depend on what the examiner can verify.
 >
-> If there's a workflow in your business that AI should be doing, tell us what
-> "working" would look like: hello@intellyra.tech
+> Intellyra answers from the books YOU upload — cited down to the page, so checking
+> the source takes one tap. Built by an aspirant who needed it, for aspirants who do.
 >
-> intellyra.tech
+> Early access is open, in small batches, with launch pricing locked for life:
+> https://intellyra.tech
 
 ---
 

@@ -428,6 +428,164 @@ h2 {
 .doc .contact-panel p { color: #b9c8d9; }
 
 /* --------------------------------------------------------------------------
+   Chat demo (signature element, product hero)
+   -------------------------------------------------------------------------- */
+.chat-frame {
+  margin: 3.2rem 0 0;
+  border: 1.5px solid var(--ink);
+  border-radius: var(--radius);
+  background: var(--paper-raised);
+  max-width: 720px;
+  overflow: hidden;
+}
+
+.chat-head {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.7rem 1.1rem;
+  border-bottom: 1px solid var(--line);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+  color: var(--ink-soft);
+  background: var(--paper);
+}
+.chat-head::before {
+  content: "";
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+  background: var(--amber-mark);
+  border: 1.5px solid var(--amber-text);
+}
+
+.chat-body { padding: 1.3rem; display: grid; gap: 1rem; }
+
+.msg { max-width: 85%; padding: 0.85rem 1.05rem; border-radius: 10px; font-size: 0.98rem; }
+.msg.user {
+  justify-self: end;
+  background: var(--blue-deep);
+  color: var(--paper-raised);
+  border-bottom-right-radius: 3px;
+}
+.msg.bot {
+  justify-self: start;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  border-bottom-left-radius: 3px;
+}
+.msg.bot p { margin: 0 0 0.5rem; }
+.msg.bot p:last-of-type { margin-bottom: 0; }
+
+.cites { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 0.75rem; }
+.cite-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.03em;
+  color: var(--amber-text);
+  background: var(--paper-raised);
+  border: 1px solid var(--amber-mark);
+  border-radius: 999px;
+  padding: 0.22rem 0.7rem;
+}
+.cite-chip::before {
+  content: "";
+  width: 0.42rem;
+  height: 0.42rem;
+  border-radius: 50%;
+  background: var(--amber-mark);
+  flex-shrink: 0;
+}
+
+.typing-dots { display: inline-flex; gap: 0.3rem; padding: 0.2rem 0; }
+.typing-dots span {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: var(--ink-soft);
+  opacity: 0.4;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .chat-body .msg { opacity: 0; transform: translateY(8px); animation: msg-in 0.5s ease-out forwards; }
+  .chat-body .msg:nth-child(1) { animation-delay: 0.3s; }
+  .chat-body .msg:nth-child(2) { animation-delay: 1.1s; }
+  .chat-body .msg:nth-child(3) { animation-delay: 2.2s; }
+  .chat-body .msg:nth-child(4) { animation-delay: 3s; }
+  .typing-dots span { animation: dot-pulse 1.2s infinite ease-in-out; }
+  .typing-dots span:nth-child(2) { animation-delay: 0.2s; }
+  .typing-dots span:nth-child(3) { animation-delay: 0.4s; }
+}
+@keyframes msg-in { to { opacity: 1; transform: translateY(0); } }
+@keyframes dot-pulse { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.9; } }
+@media (prefers-reduced-motion: reduce) { .chat-body .msg { opacity: 1; } }
+
+/* --------------------------------------------------------------------------
+   Pricing
+   -------------------------------------------------------------------------- */
+.price-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.4rem;
+  align-items: stretch;
+}
+
+.price-card {
+  background: var(--paper-raised);
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.7rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+}
+.price-card.featured { border-color: var(--ink); position: relative; }
+.price-card.featured::before {
+  content: "MOST ASPIRANTS PICK THIS";
+  position: absolute;
+  top: -0.75rem;
+  left: 1.1rem;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+  background: var(--amber-mark);
+  color: var(--ink);
+  border: 1px solid var(--amber-text);
+  border-radius: 999px;
+  padding: 0.15rem 0.7rem;
+}
+
+.price-card h3 { font-family: var(--font-display); font-size: 1.1rem; font-weight: 600; }
+.price-amount { font-family: var(--font-display); font-size: 2rem; font-weight: 600; margin: 0.7rem 0 0.2rem; }
+.price-amount .per { font-size: 0.95rem; font-weight: 400; color: var(--ink-soft); font-family: var(--font-mono); }
+.price-note { font-family: var(--font-mono); font-size: 0.75rem; color: var(--amber-text); margin-bottom: 1rem; }
+
+.price-card ul { list-style: none; margin: 0 0 1.5rem; display: grid; gap: 0.55rem; flex-grow: 1; }
+.price-card li { font-size: 0.94rem; color: var(--ink-soft); padding-left: 1.3rem; position: relative; }
+.price-card li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.42em;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+  background: var(--paper);
+  border: 1.5px solid var(--blue);
+}
+
+.pricing-fineprint {
+  margin-top: 1.6rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+}
+
+/* --------------------------------------------------------------------------
    Contact page
    -------------------------------------------------------------------------- */
 .contact-grid {

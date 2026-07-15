@@ -27,11 +27,11 @@
       Intellyra
     </a>
     <nav class="site-nav" aria-label="Main">
-      <a href="about.html">About</a>
-      <a href="index.html#services">What we build</a>
-      <a href="index.html#process">How we work</a>
+      <a href="index.html#features">Features</a>
+      <a href="index.html#how">How it works</a>
+      <a href="index.html#pricing">Pricing</a>
       <a href="help.html">Help</a>
-      <a href="contact.html" class="nav-cta">Contact</a>
+      <a href="index.html#early-access" class="nav-cta">Get early access</a>
     </nav>
   </div>
 </header>
@@ -55,13 +55,13 @@
           <input id="cf-email" name="email" type="email" autocomplete="email" required>
         </div>
         <div class="field">
-          <label for="cf-org">Organisation</label>
-          <input id="cf-org" name="org" type="text" autocomplete="organization">
+          <label for="cf-org">Exam / organisation</label>
+          <input id="cf-org" name="org" type="text" placeholder="e.g. UPSC CSE 2027 — or your institute">
         </div>
         <div class="field">
-          <label for="cf-message">What should AI be doing for you? <span class="req">*</span></label>
+          <label for="cf-message">How can we help? <span class="req">*</span></label>
           <textarea id="cf-message" name="message" required
-            placeholder="Describe the workflow, the data you have, and what &quot;working&quot; would look like."></textarea>
+            placeholder="A question, a problem, feedback, billing — anything. If it's a bug, tell us what you expected and what happened instead."></textarea>
         </div>
 
         <p class="form-note">
@@ -81,7 +81,7 @@
           <dt>LinkedIn</dt>
           <dd><a href="https://www.linkedin.com/company/intellyra" rel="noopener">linkedin.com/company/intellyra</a></dd>
           <dt>Based in</dt>
-          <dd>New Delhi, India — working with clients everywhere</dd>
+          <dd>New Delhi, India — built for aspirants everywhere</dd>
           <dt>Prefer a call?</dt>
           <dd>Email us two or three time slots that suit you and we'll confirm one.</dd>
         </dl>
@@ -126,7 +126,7 @@ document.getElementById('contact-form').addEventListener('submit', function (e) 
     f[missing[0]].focus();
     return;
   }
-  var subject = 'Project enquiry — ' + (f.org.value.trim() || f.name.value.trim());
+  var subject = 'Intellyra — ' + (f.org.value.trim() || f.name.value.trim());
   var body = 'Name: ' + f.name.value.trim() +
              '\nEmail: ' + f.email.value.trim() +
              '\nOrganisation: ' + (f.org.value.trim() || '—') +

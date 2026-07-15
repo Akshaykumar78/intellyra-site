@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Intellyra — AI software studio</title>
-<meta name="description" content="Intellyra designs, builds, and runs production AI software — LLM integrations, retrieval systems, and custom AI products that work with your data.">
+<title>Intellyra — Ask your books, not the internet</title>
+<meta name="description" content="Intellyra is a study copilot for serious exam aspirants. Upload the books and notes you trust and get answers cited down to the page — shaped for the exam hall.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -27,11 +27,11 @@
       Intellyra
     </a>
     <nav class="site-nav" aria-label="Main">
-      <a href="about.html">About</a>
-      <a href="#services">What we build</a>
-      <a href="#process">How we work</a>
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
       <a href="help.html">Help</a>
-      <a href="contact.html" class="nav-cta">Contact</a>
+      <a href="#early-access" class="nav-cta">Get early access</a>
     </nav>
   </div>
 </header>
@@ -41,21 +41,83 @@
   <!-- ================= Hero ================= -->
   <section class="hero">
     <div class="wrap">
-      <p class="eyebrow">AI software studio</p>
-      <h1>We build AI systems that make it to production.</h1>
+      <p class="eyebrow">Study copilot for serious aspirants</p>
+      <h1>Ask your books, not the internet.</h1>
       <p class="hero-sub">
-        Intellyra designs, builds, and runs AI software — LLM integrations, retrieval
-        systems, and custom AI products that work with your data and ship into the
-        stack you already have.
+        Upload the books and notes you already trust. Intellyra answers your questions
+        from them — cited down to the page, shaped for the exam hall. No internet
+        guesswork, no "sounds right" answers you can't verify.
       </p>
       <div class="hero-actions">
-        <a class="btn btn-solid" href="#contact">Start a project</a>
-        <a class="btn btn-ghost" href="#services">See what we build</a>
+        <a class="btn btn-solid" href="#early-access">Get early access</a>
+        <a class="btn btn-ghost" href="#how">See how it works</a>
+      </div>
+
+      <div class="chat-frame" role="img" aria-label="Example chat: a question about Money Bills answered with citations to specific pages of the user's own books.">
+        <div class="chat-head">Intellyra — My Library · 7 books indexed</div>
+        <div class="chat-body">
+          <div class="msg user">What's the difference between a Money Bill and a Financial Bill? Answer from my books.</div>
+          <div class="msg bot">
+            <p>A <strong>Money Bill</strong> contains <em>only</em> matters listed in Article 110(1)
+            — taxation, government borrowing, and the Consolidated Fund. A
+            <strong>Financial Bill</strong> touches those matters <em>plus</em> other provisions,
+            so unlike a Money Bill it needs passage in both Houses, and the Rajya Sabha
+            can amend it.</p>
+            <div class="cites">
+              <span class="cite-chip">Indian Polity · Laxmikanth · p. 214</span>
+              <span class="cite-chip">Intro to the Constitution · Basu · p. 189</span>
+            </div>
+          </div>
+          <div class="msg user">Now a 50-word version I can write in Mains.</div>
+          <div class="msg bot"><span class="typing-dots" aria-label="Intellyra is typing"><span></span><span></span><span></span></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Features ================= -->
+  <section class="section" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Answers you can trace, not just trust</h2>
+        <p>Generic AI chat gives you confident answers from nowhere. Intellyra gives you answers from the exact shelf you'd revise from — and shows its work.</p>
+      </div>
+      <div class="module-grid">
+        <div class="module">
+          <span class="module-id">mod-01</span>
+          <h3>Cited to the page</h3>
+          <p>Every claim carries the book and page it came from. Tap a citation to read the original passage before you rely on it.</p>
+        </div>
+        <div class="module">
+          <span class="module-id">mod-02</span>
+          <h3>Your library only</h3>
+          <p>Answers come exclusively from the books and notes you upload — never from internet guesswork that sounds right until the examiner reads it.</p>
+        </div>
+        <div class="module">
+          <span class="module-id">mod-03</span>
+          <h3>PYQ-aware</h3>
+          <p>Upload past papers and answers flag where the exam has already touched a topic — so you study what actually gets asked.</p>
+        </div>
+        <div class="module">
+          <span class="module-id">mod-04</span>
+          <h3>Exam-shaped answers</h3>
+          <p>Definitions, thinkers, applied examples, the 50-word version — synthesis you can reproduce under time pressure, not essays of fluff.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= How it works ================= -->
+  <section class="section" id="how">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>How it works</h2>
+        <p>Your library becomes a system you can question. Nothing leaves it; everything cites back into it.</p>
       </div>
 
       <figure class="schematic-frame">
         <svg class="schematic-svg" viewBox="0 0 900 250" role="img"
-             aria-label="System diagram: your data flows through retrieval into a model and out to your product, with a feedback loop back into retrieval.">
+             aria-label="System diagram: your books are page-indexed, retrieved from, and answered over, producing cited answers — with your follow-up questions improving retrieval.">
 
           <!-- flow lines -->
           <line class="flow draw" x1="170" y1="120" x2="242" y2="120"/>
@@ -70,22 +132,22 @@
           <!-- feedback loop -->
           <path class="flow flow-dash draw d3" d="M 795 150 L 795 210 L 325 210 L 325 154"/>
           <polygon class="arrowhead fade-in d4" points="320,154 325,144 330,154"/>
-          <text class="anno fade-in d4" x="480" y="202">feedback loop — usage improves retrieval</text>
+          <text class="anno fade-in d4" x="470" y="202">your follow-ups sharpen what gets retrieved next</text>
 
           <!-- boxes -->
           <g class="fade-in">
             <rect class="box" x="20" y="90" width="150" height="60" rx="5"/>
-            <text class="box-label" x="95" y="126" text-anchor="middle">YOUR DATA</text>
+            <text class="box-label" x="95" y="126" text-anchor="middle">YOUR BOOKS</text>
             <circle class="port" cx="170" cy="120" r="4"/>
-            <text class="anno" x="26" y="76">docs · databases · APIs</text>
+            <text class="anno" x="26" y="76">PDFs · notes · past papers</text>
           </g>
 
           <g class="fade-in d1">
             <rect class="box" x="252" y="90" width="148" height="60" rx="5"/>
-            <text class="box-label" x="326" y="126" text-anchor="middle">RETRIEVAL</text>
+            <text class="box-label" x="326" y="126" text-anchor="middle">PAGE INDEX</text>
             <circle class="port" cx="252" cy="120" r="4"/>
             <circle class="port" cx="400" cy="120" r="4"/>
-            <text class="anno" x="258" y="76">indexed · reranked · cited</text>
+            <text class="anno" x="258" y="76">every page mapped</text>
           </g>
 
           <g class="fade-in d2">
@@ -93,116 +155,118 @@
             <text class="box-label" x="556" y="126" text-anchor="middle">MODEL</text>
             <circle class="port" cx="482" cy="120" r="4"/>
             <circle class="port" cx="630" cy="120" r="4"/>
-            <text class="anno" x="488" y="76">evals gate every release</text>
+            <text class="anno" x="488" y="76">reads only your library</text>
           </g>
 
           <g class="fade-in d3">
             <rect class="box" x="712" y="90" width="168" height="60" rx="5"/>
-            <text class="box-label" x="796" y="126" text-anchor="middle">YOUR PRODUCT</text>
+            <text class="box-label" x="796" y="126" text-anchor="middle">CITED ANSWER</text>
             <circle class="port" cx="712" cy="120" r="4"/>
-            <text class="anno" x="718" y="76">ships into your stack</text>
+            <text class="anno" x="718" y="76">page-cited · exam-shaped</text>
           </g>
         </svg>
-        <figcaption>fig. 01 — a typical Intellyra system: retrieval-augmented, evaluated, and wired into the product you already run.</figcaption>
+        <figcaption>fig. 01 — how Intellyra answers: retrieval over your page-indexed library, so every answer can point back to its source.</figcaption>
       </figure>
     </div>
   </section>
 
-  <!-- ================= Services ================= -->
-  <section class="section" id="services">
+  <!-- ================= Pricing ================= -->
+  <section class="section" id="pricing">
     <div class="wrap">
       <div class="section-head">
-        <h2>What we build</h2>
-        <p>Four kinds of systems, one standard: it has to hold up in front of real users, on real data, at real volume.</p>
+        <h2>Pricing</h2>
+        <p>Less than a test series, for every subject you're carrying.</p>
       </div>
-      <div class="module-grid">
-        <div class="module">
-          <span class="module-id">mod-01</span>
-          <h3>Custom AI products</h3>
-          <p>Full products with AI at the core — from the first working prototype to the version your customers rely on.</p>
+
+      <div class="price-grid">
+        <div class="price-card">
+          <h3>Starter</h3>
+          <p class="price-amount">₹0</p>
+          <p class="price-note">try it properly, free</p>
+          <ul>
+            <li>2 books or note sets</li>
+            <li>30 questions a month</li>
+            <li>Answers cited to the page</li>
+          </ul>
+          <a class="btn btn-ghost" href="#early-access">Get early access</a>
         </div>
-        <div class="module">
-          <span class="module-id">mod-02</span>
-          <h3>LLM integration</h3>
-          <p>Copilots, assistants, and smart features built into the software your team already works in — not another tab.</p>
+
+        <div class="price-card featured">
+          <h3>Aspirant</h3>
+          <p class="price-amount">₹349 <span class="per">/ month</span></p>
+          <p class="price-note">early-access price, locked for life</p>
+          <ul>
+            <li>25 books &amp; note sets</li>
+            <li>Unlimited questions</li>
+            <li>PYQ-aware answers</li>
+            <li>Exam-shaped synthesis modes</li>
+          </ul>
+          <a class="btn btn-solid" href="#early-access">Get early access</a>
         </div>
-        <div class="module">
-          <span class="module-id">mod-03</span>
-          <h3>Retrieval &amp; knowledge systems</h3>
-          <p>RAG pipelines that answer from your documents with citations, not guesses — search your organisation can trust.</p>
-        </div>
-        <div class="module">
-          <span class="module-id">mod-04</span>
-          <h3>Automation &amp; agents</h3>
-          <p>Agents that take on real workflows — triage, drafting, extraction, review — with people staying in control.</p>
+
+        <div class="price-card">
+          <h3>Aspirant yearly</h3>
+          <p class="price-amount">₹2,999 <span class="per">/ year</span></p>
+          <p class="price-note">two months free vs monthly</p>
+          <ul>
+            <li>Everything in Aspirant</li>
+            <li>Price held for your whole journey</li>
+            <li>Priority support</li>
+          </ul>
+          <a class="btn btn-ghost" href="#early-access">Get early access</a>
         </div>
       </div>
+
+      <p class="pricing-fineprint">
+        Launch pricing for the first cohort — it stays yours for as long as you subscribe.
+        Prices include GST. Cancel anytime; access runs to the end of the billing period.
+        Unlimited is subject to fair use.
+      </p>
     </div>
   </section>
 
-  <!-- ================= Process ================= -->
-  <section class="section" id="process">
+  <!-- ================= Early access ================= -->
+  <section class="section" id="early-access">
     <div class="wrap">
       <div class="section-head">
-        <h2>How we work</h2>
-        <p>Every engagement follows the same path from question to running system.</p>
+        <h2>Get early access</h2>
+        <p>We're onboarding the first cohort in small batches so every aspirant gets real support. Tell us about your exam and we'll reserve your spot.</p>
       </div>
-      <ol class="process">
-        <li>
-          <h3>Discover</h3>
-          <p>We map your workflow and find the places where AI actually pays for itself — and tell you plainly where it doesn't.</p>
-        </li>
-        <li>
-          <h3>Prototype</h3>
-          <p>A working system on your real data within weeks. You judge results, not slide decks.</p>
-        </li>
-        <li>
-          <h3>Production</h3>
-          <p>Hardening, evaluation suites, monitoring, and cost control. This is where most AI projects fail; it's where we spend most of our care.</p>
-        </li>
-        <li>
-          <h3>Operate</h3>
-          <p>We run what we build, measure it against agreed benchmarks, and keep improving it as models and your needs change.</p>
-        </li>
-      </ol>
-    </div>
-  </section>
 
-  <!-- ================= Principles ================= -->
-  <section class="section">
-    <div class="wrap">
-      <div class="section-head">
-        <h2>How we think</h2>
-      </div>
-      <div class="principles">
-        <div>
-          <h3>Production first</h3>
-          <p>A demo is not a deliverable. We design for the day after launch — latency, cost, failure modes, and the person on call.</p>
-        </div>
-        <div>
-          <h3>Evaluated, not vibes</h3>
-          <p>Every release passes an evaluation suite built on your data and your definition of correct. If we can't measure it, we don't ship it.</p>
-        </div>
-        <div>
-          <h3>Your data stays yours</h3>
-          <p>Client data is used only to deliver your system. It is never used to train models for anyone else — that's in our contracts, not just our marketing.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+      <div class="contact-grid">
+        <form id="early-access-form" novalidate>
+          <div class="field">
+            <label for="ea-name">Your name <span class="req">*</span></label>
+            <input id="ea-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="ea-email">Your email <span class="req">*</span></label>
+            <input id="ea-email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="ea-exam">Which exam are you preparing for? <span class="req">*</span></label>
+            <input id="ea-exam" name="exam" type="text" placeholder="e.g. UPSC CSE 2027, Psychology optional" required>
+          </div>
 
-  <!-- ================= Contact ================= -->
-  <section class="section" id="contact">
-    <div class="wrap">
-      <div class="contact-panel">
-        <h2>Have a workflow AI should be doing?</h2>
-        <p>
-          Tell us what it is and what "working" would look like. We'll reply within two
-          business days with an honest read on whether AI fits — and a first sketch of
-          the system if it does. Or email us directly at
-          <a class="plain" href="mailto:hello@intellyra.tech">hello@intellyra.tech</a>.
-        </p>
-        <a class="btn btn-solid" href="contact.html">Contact us</a>
+          <p class="form-note">
+            Sending opens a pre-filled email in your mail app — nothing goes to a server.
+            Your details are handled as described in our <a href="privacy.html">privacy policy</a>.
+          </p>
+
+          <button class="btn btn-solid" type="submit">Request early access</button>
+        </form>
+
+        <aside class="contact-aside">
+          <h2>Why join early</h2>
+          <dl>
+            <dt>Price lock</dt>
+            <dd>Early-cohort pricing stays yours for as long as you subscribe.</dd>
+            <dt>Shape the product</dt>
+            <dd>First-cohort requests set the roadmap — your optional could be the next thing we tune for.</dd>
+            <dt>Built by an aspirant</dt>
+            <dd>Intellyra grew out of a tool its founder built for their own preparation. It exists because generic AI chat wasn't good enough to revise from.</dd>
+          </dl>
+        </aside>
       </div>
     </div>
   </section>
@@ -235,6 +299,24 @@
     </nav>
   </div>
 </footer>
+
+<script>
+document.getElementById('early-access-form').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var f = e.target;
+  var missing = ['name', 'email', 'exam'].filter(function (k) { return !f[k].value.trim(); });
+  if (missing.length) {
+    f[missing[0]].focus();
+    return;
+  }
+  var body = 'Name: ' + f.name.value.trim() +
+             '\nEmail: ' + f.email.value.trim() +
+             '\nExam: ' + f.exam.value.trim();
+  location.href = 'mailto:hello@intellyra.tech?subject=' +
+                  encodeURIComponent('Early access — Intellyra') +
+                  '&body=' + encodeURIComponent(body);
+});
+</script>
 
 </body>
 </html>

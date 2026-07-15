@@ -1,11 +1,12 @@
-# Intellyra — company website
+# Intellyra — product website
 
-Static site for **Intellyra**, an AI software studio. No build step, no dependencies —
-four files you can host anywhere.
+Static site for **Intellyra**, a SaaS study copilot: chat with your own books,
+answers cited to the page. No build step, no dependencies.
 
 ```
-index.html      homepage (hero schematic, services, process, principles, contact)
-about.html      the studio, the Lyra-constellation story, how we choose work
+index.html      landing page (chat demo hero, features, how-it-works schematic,
+                pricing, early-access form)
+about.html      founder story, the Lyra-constellation story, product beliefs
 help.html       Help & FAQ — native <details> accordions, no JS
 contact.html    contact form (backend-free: composes a mailto in the visitor's mail app)
 privacy.html    privacy policy   (DPDP Act 2023 + GDPR aware, dated 15 July 2026)
@@ -16,8 +17,8 @@ logo.svg        512px master logo (PNG exports: logo-1024.png, logo-linkedin-300
 banner-linkedin.svg  1128×191 banner master (export: banner-linkedin.png)
 ```
 
-Every page shares the same header nav (About · What we build · How we work · Help ·
-Contact) and footer (About · Help · Contact · Privacy · Terms · LinkedIn).
+Every page shares the same header nav (Features · How it works · Pricing · Help ·
+Get early access) and footer (About · Help · Contact · Privacy · Terms · LinkedIn).
 
 ## Preview locally
 
